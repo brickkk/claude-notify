@@ -1,0 +1,39 @@
+{
+  "name": "session-chime",
+  "version": "0.1.0",
+  "description": "Spielt einen Ton, wenn eine Claude-Session fertig ist oder auf eine Antwort von dir wartet.",
+  "author": {
+    "name": "brickkk"
+  },
+  "repository": "https://github.com/brickkk/claude-notify",
+  "userConfig": {
+    "volume": {
+      "type": "number",
+      "title": "Lautstärke",
+      "description": "Lautstärke der Töne von 0 (stumm) bis 4, 1 ist normal.",
+      "default": 1
+    },
+    "min_seconds": {
+      "type": "number",
+      "title": "Mindestdauer in Sekunden",
+      "description": "Ein Turn, der kürzer lief, endet ohne Ton. 0 meldet jedes Turn-Ende.",
+      "default": 0
+    },
+    "ask_chime": {
+      "type": "string",
+      "title": "Ton bei Rückfragen",
+      "description": "waiting: erst wenn eine Freigabe oder Frage etwa sechs Sekunden unbeantwortet ist. immediately: sofort, wenn sie erscheint.",
+      "default": "waiting",
+      "options": [
+        "waiting",
+        "immediately"
+      ]
+    },
+    "chime_while_agents_run": {
+      "type": "boolean",
+      "title": "Ton trotz laufender Hintergrund-Agenten",
+      "description": "Auch dann melden, wenn die Session nur pausiert, weil sie auf eigene Hintergrund-Agenten wartet und von selbst weitermacht.",
+      "default": false
+    }
+  }
+}

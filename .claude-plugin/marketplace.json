@@ -1,0 +1,15 @@
+{
+  "name": "session-chime",
+  "owner": {
+    "name": "brickkk"
+  },
+  "plugins": [
+    {
+      "name": "session-chime",
+      "source": "./"
+    }
+  ],
+  "metadata": {
+    "description": "session-chime: ein Ton, wenn eine Claude-Code-Session fertig ist oder auf dich wartet."
+  }
+}
